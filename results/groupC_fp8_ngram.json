@@ -1,0 +1,478 @@
+{
+  "group_name": "groupC_fp8_ngram",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "vllm_version": "0.8.5.post1",
+  "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "server_config": {
+    "enable_prefix_caching": true,
+    "fp8": true,
+    "ngram_spec": true
+  },
+  "gpu_seconds": 336.7,
+  "est_usd": 0.369,
+  "results": [
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 0,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 152.97,
+      "mean_decode_ms": 462.0,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 153.74,
+      "vlm_wait_s": 0.615,
+      "robot_motion_s": 2.65,
+      "total_wall_clock_s": 3.265,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 152.97,
+          "decode_ms": 462.0,
+          "total_vlm_ms": 614.97,
+          "effective_wait_ms": 614.97,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +03 -02 090 g0\nm +03 -02 082 g0\nm +03 -02 082 g1\nm +03 -02 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 1,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 127.22,
+      "mean_decode_ms": 521.73,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 162.24,
+      "vlm_wait_s": 0.649,
+      "robot_motion_s": 2.7,
+      "total_wall_clock_s": 3.349,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 127.22,
+          "decode_ms": 521.73,
+          "total_vlm_ms": 648.94,
+          "effective_wait_ms": 648.94,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +02 -03 090 g0\nm +02 -03 082 g0\nm +02 -03 082 g1\nm +02 -03 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 2,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 123.62,
+      "mean_decode_ms": 488.74,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 153.09,
+      "vlm_wait_s": 0.612,
+      "robot_motion_s": 3.35,
+      "total_wall_clock_s": 3.962,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 123.62,
+          "decode_ms": 488.74,
+          "total_vlm_ms": 612.36,
+          "effective_wait_ms": 612.36,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +00 090 g0\nm +00 +00 082 g0\nm +00 +00 082 g1\nm +00 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 3,
+      "success": true,
+      "turns": 3,
+      "total_actions": 12,
+      "mean_ttft_ms": 109.63,
+      "mean_decode_ms": 474.89,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 1132.0,
+      "per_action_latency_ms": 146.13,
+      "vlm_wait_s": 1.754,
+      "robot_motion_s": 9.3,
+      "total_wall_clock_s": 11.054,
+      "total_prompt_tokens": 3396,
+      "total_completion_tokens": 168,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 119.45,
+          "decode_ms": 466.61,
+          "total_vlm_ms": 586.05,
+          "effective_wait_ms": 586.05,
+          "prompt_tokens": 889,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +01 +03 090 g0\nm +01 +03 082 g0\nm +01 +03 082 g1\nm +01 +03 102 g1"
+        },
+        {
+          "turn": 2,
+          "ttft_ms": 104.0,
+          "decode_ms": 462.96,
+          "total_vlm_ms": 566.97,
+          "effective_wait_ms": 566.97,
+          "prompt_tokens": 1207,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +03 090 g0\nm +00 +03 082 g0\nm +00 +03 082 g1\nm +00 +03 102 g1"
+        },
+        {
+          "turn": 3,
+          "ttft_ms": 105.45,
+          "decode_ms": 495.09,
+          "total_vlm_ms": 600.54,
+          "effective_wait_ms": 600.54,
+          "prompt_tokens": 1300,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +03 090 g0\nm +00 +03 082 g0\nm +00 +03 082 g1\nm +00 +03 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 4,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 134.34,
+      "mean_decode_ms": 483.41,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 889.0,
+      "per_action_latency_ms": 154.44,
+      "vlm_wait_s": 0.618,
+      "robot_motion_s": 2.7,
+      "total_wall_clock_s": 3.318,
+      "total_prompt_tokens": 889,
+      "total_completion_tokens": 56,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 134.34,
+          "decode_ms": 483.41,
+          "total_vlm_ms": 617.75,
+          "effective_wait_ms": 617.75,
+          "prompt_tokens": 889,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +03 +00 090 g0\nm +03 +00 082 g0\nm +03 +00 082 g1\nm +03 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "stage_name": "Stage 3: + FP8 & N-Gram Spec Decode",
+      "task": "Lift",
+      "seed": 5,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 119.79,
+      "mean_decode_ms": 466.85,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 146.66,
+      "vlm_wait_s": 0.587,
+      "robot_motion_s": 2.55,
+      "total_wall_clock_s": 3.137,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 119.79,
+          "decode_ms": 466.85,
+          "total_vlm_ms": 586.63,
+          "effective_wait_ms": 586.63,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +01 090 g0\nm +00 +01 082 g0\nm +00 +01 082 g1\nm +00 +01 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 0,
+      "success": true,
+      "turns": 2,
+      "total_actions": 8,
+      "mean_ttft_ms": 114.52,
+      "mean_decode_ms": 478.65,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 1047.0,
+      "per_action_latency_ms": 55.52,
+      "vlm_wait_s": 0.444,
+      "robot_motion_s": 6.25,
+      "total_wall_clock_s": 6.694,
+      "total_prompt_tokens": 2094,
+      "total_completion_tokens": 112,
+      "guard_events": [
+        "stall_early_exit",
+        "missed_grasp_abort",
+        "grasp_confirmed_early",
+        "grasp_confirmed"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 123.76,
+          "decode_ms": 475.65,
+          "total_vlm_ms": 599.41,
+          "effective_wait_ms": 231.86,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +03 +02 090 g0\nm +03 +02 082 g0\nm +03 +02 082 g1\nm +03 +02 102 g1"
+        },
+        {
+          "turn": 2,
+          "ttft_ms": 105.28,
+          "decode_ms": 481.66,
+          "total_vlm_ms": 586.94,
+          "effective_wait_ms": 212.3,
+          "prompt_tokens": 1206,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +00 090 g0\nm +00 +00 082 g0\nm +00 +00 082 g1\nm +00 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 1,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 87.13,
+      "mean_decode_ms": 494.36,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 49.8,
+      "vlm_wait_s": 0.199,
+      "robot_motion_s": 2.4,
+      "total_wall_clock_s": 2.599,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [
+        "grasp_confirmed_early",
+        "grasp_confirmed"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 87.13,
+          "decode_ms": 494.36,
+          "total_vlm_ms": 581.49,
+          "effective_wait_ms": 199.22,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +02 -03 090 g0\nm +02 -03 082 g0\nm +02 -03 082 g1\nm +02 -03 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 2,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 87.8,
+      "mean_decode_ms": 493.21,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 50.4,
+      "vlm_wait_s": 0.202,
+      "robot_motion_s": 3.05,
+      "total_wall_clock_s": 3.252,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [
+        "stall_early_exit",
+        "stall_early_exit",
+        "grasp_confirmed"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 87.8,
+          "decode_ms": 493.21,
+          "total_vlm_ms": 581.01,
+          "effective_wait_ms": 201.6,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +00 090 g0\nm +00 +00 082 g0\nm +00 +00 082 g1\nm +00 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 3,
+      "success": true,
+      "turns": 2,
+      "total_actions": 8,
+      "mean_ttft_ms": 94.82,
+      "mean_decode_ms": 492.08,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 1047.5,
+      "per_action_latency_ms": 52.49,
+      "vlm_wait_s": 0.42,
+      "robot_motion_s": 5.9,
+      "total_wall_clock_s": 6.32,
+      "total_prompt_tokens": 2095,
+      "total_completion_tokens": 112,
+      "guard_events": [
+        "stall_early_exit",
+        "stall_early_exit",
+        "missed_grasp_abort",
+        "stall_early_exit"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 87.55,
+          "decode_ms": 487.4,
+          "total_vlm_ms": 574.95,
+          "effective_wait_ms": 199.16,
+          "prompt_tokens": 889,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +00 090 g0\nm +00 +00 082 g0\nm +00 +00 082 g1\nm +00 +00 102 g1"
+        },
+        {
+          "turn": 2,
+          "ttft_ms": 102.1,
+          "decode_ms": 496.77,
+          "total_vlm_ms": 598.87,
+          "effective_wait_ms": 220.77,
+          "prompt_tokens": 1206,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +00 090 g0\nm +00 +00 082 g0\nm +00 +00 082 g1\nm +00 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 4,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 84.49,
+      "mean_decode_ms": 501.36,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 889.0,
+      "per_action_latency_ms": 50.12,
+      "vlm_wait_s": 0.2,
+      "robot_motion_s": 2.45,
+      "total_wall_clock_s": 2.65,
+      "total_prompt_tokens": 889,
+      "total_completion_tokens": 56,
+      "guard_events": [
+        "grasp_confirmed_early",
+        "grasp_confirmed"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 84.49,
+          "decode_ms": 501.36,
+          "total_vlm_ms": 585.85,
+          "effective_wait_ms": 200.46,
+          "prompt_tokens": 889,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +03 +00 090 g0\nm +03 +00 082 g0\nm +03 +00 082 g1\nm +03 +00 102 g1"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "stage_name": "Stage 4: + Full-Duplex Stream & Proprio Guard",
+      "task": "Lift",
+      "seed": 5,
+      "success": true,
+      "turns": 1,
+      "total_actions": 4,
+      "mean_ttft_ms": 82.92,
+      "mean_decode_ms": 504.01,
+      "mean_tokens_per_turn": 56.0,
+      "mean_prompt_tokens": 888.0,
+      "per_action_latency_ms": 50.7,
+      "vlm_wait_s": 0.203,
+      "robot_motion_s": 2.35,
+      "total_wall_clock_s": 2.553,
+      "total_prompt_tokens": 888,
+      "total_completion_tokens": 56,
+      "guard_events": [
+        "grasp_confirmed",
+        "grasp_confirmed"
+      ],
+      "turn_logs": [
+        {
+          "turn": 1,
+          "ttft_ms": 82.92,
+          "decode_ms": 504.01,
+          "total_vlm_ms": 586.93,
+          "effective_wait_ms": 202.79,
+          "prompt_tokens": 888,
+          "completion_tokens": 56,
+          "actions_executed": 4,
+          "raw_text": "m +00 +01 090 g0\nm +00 +01 082 g0\nm +00 +01 082 g1\nm +00 +01 102 g1"
+        }
+      ]
+    }
+  ]
+}
