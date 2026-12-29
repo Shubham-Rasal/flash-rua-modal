@@ -1,0 +1,524 @@
+{
+  "inkling_epoch1_nvfp4_sync10": {
+    "meta": {
+      "run_tag": "v2_ep1_sync10",
+      "model_rel_path": "models/Inkling-2-Mini-libero-ep1",
+      "decoder": "median of 16 samples at T=1.0, execute 4 of 8",
+      "gpu_elapsed_s": 935.938427729,
+      "est_h100_cost_usd": 1.0269
+    },
+    "modes": {
+      "sync_baseline": {
+        "episodes": 10,
+        "successes": 0,
+        "episode_results": [
+          {
+            "task_id": 0,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 1,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 2,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 3,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 4,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 5,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 6,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 7,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 8,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 9,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          }
+        ]
+      }
+    }
+  },
+  "inkling_epoch3_nvfp4_final_full": {
+    "meta": {
+      "run_tag": "final_full",
+      "model_rel_path": "models/Inkling-2-Mini-libero-final",
+      "lookahead_at": 6,
+      "gpu_elapsed_s": 1298.904201943,
+      "est_h100_cost_usd": 1.4252
+    },
+    "modes": {
+      "sync_baseline": {
+        "episodes": 20,
+        "successes": 0,
+        "episode_results": [
+          {
+            "task_id": 0,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 0,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 1,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 1,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 2,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 2,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 3,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 3,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 4,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 4,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 5,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 5,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 6,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 6,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 7,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 7,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 8,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 8,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 9,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 9,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          }
+        ]
+      },
+      "flash_rua": {
+        "episodes": 20,
+        "successes": 0,
+        "episode_results": [
+          {
+            "task_id": 0,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 0,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 1,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 1,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 2,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 2,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 3,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 3,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 4,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 4,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 5,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 5,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 6,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 6,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 7,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 7,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 8,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 8,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 9,
+            "trial": 0,
+            "success": false,
+            "steps": 220
+          },
+          {
+            "task_id": 9,
+            "trial": 1,
+            "success": false,
+            "steps": 220
+          }
+        ]
+      }
+    }
+  },
+  "qwen2_5_vl_7b_zero_shot": {
+    "group0_libero_bf16_baseline": {
+      "suite": "libero_spatial",
+      "max_steps": 300,
+      "model_id": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "stage": 0,
+      "episodes": 20,
+      "successes": 0,
+      "episode_results": [
+        {
+          "task_id": 0,
+          "success": false
+        },
+        {
+          "task_id": 0,
+          "success": false
+        },
+        {
+          "task_id": 1,
+          "success": false
+        },
+        {
+          "task_id": 1,
+          "success": false
+        },
+        {
+          "task_id": 2,
+          "success": false
+        },
+        {
+          "task_id": 2,
+          "success": false
+        },
+        {
+          "task_id": 3,
+          "success": false
+        },
+        {
+          "task_id": 3,
+          "success": false
+        },
+        {
+          "task_id": 4,
+          "success": false
+        },
+        {
+          "task_id": 4,
+          "success": false
+        },
+        {
+          "task_id": 5,
+          "success": false
+        },
+        {
+          "task_id": 5,
+          "success": false
+        },
+        {
+          "task_id": 6,
+          "success": false
+        },
+        {
+          "task_id": 6,
+          "success": false
+        },
+        {
+          "task_id": 7,
+          "success": false
+        },
+        {
+          "task_id": 7,
+          "success": false
+        },
+        {
+          "task_id": 8,
+          "success": false
+        },
+        {
+          "task_id": 8,
+          "success": false
+        },
+        {
+          "task_id": 9,
+          "success": false
+        },
+        {
+          "task_id": 9,
+          "success": false
+        }
+      ]
+    },
+    "group4_libero_fp8_flashrua": {
+      "suite": "libero_spatial",
+      "max_steps": 300,
+      "model_id": "RedHatAI/Qwen2.5-VL-7B-Instruct-FP8-dynamic",
+      "stage": 4,
+      "episodes": 20,
+      "successes": 0,
+      "episode_results": [
+        {
+          "task_id": 0,
+          "success": false
+        },
+        {
+          "task_id": 0,
+          "success": false
+        },
+        {
+          "task_id": 1,
+          "success": false
+        },
+        {
+          "task_id": 1,
+          "success": false
+        },
+        {
+          "task_id": 2,
+          "success": false
+        },
+        {
+          "task_id": 2,
+          "success": false
+        },
+        {
+          "task_id": 3,
+          "success": false
+        },
+        {
+          "task_id": 3,
+          "success": false
+        },
+        {
+          "task_id": 4,
+          "success": false
+        },
+        {
+          "task_id": 4,
+          "success": false
+        },
+        {
+          "task_id": 5,
+          "success": false
+        },
+        {
+          "task_id": 5,
+          "success": false
+        },
+        {
+          "task_id": 6,
+          "success": false
+        },
+        {
+          "task_id": 6,
+          "success": false
+        },
+        {
+          "task_id": 7,
+          "success": false
+        },
+        {
+          "task_id": 7,
+          "success": false
+        },
+        {
+          "task_id": 8,
+          "success": false
+        },
+        {
+          "task_id": 8,
+          "success": false
+        },
+        {
+          "task_id": 9,
+          "success": false
+        },
+        {
+          "task_id": 9,
+          "success": false
+        }
+      ]
+    }
+  }
+}

@@ -15,6 +15,8 @@ from typing import Any, Dict, List
 
 import modal
 
+REPO_DIR = Path(__file__).resolve().parent
+
 APP_NAME = "flash-rua-modal"
 VOL_NAME = "flash-rua-vol"
 MODEL_ID = "Qwen/Qwen2.5-VL-7B-Instruct"
@@ -61,7 +63,7 @@ image = (
         "VLLM_WORKER_MULTIPROC_METHOD": "spawn",
         "VLLM_USE_V1": "1",
     })
-    .add_local_dir("/workspace/flash-rua-modal", remote_path="/app")
+    .add_local_dir(str(REPO_DIR), remote_path="/app")
 )
 
 
@@ -398,7 +400,7 @@ def main(mode: str = "download_and_smoke"):
         d = download_model.remote()
         print("Download:", d)
         s = smoke_test.remote()
-        Path("/workspace/flash-rua-modal/smoke_result.json").write_text(json.dumps(s, indent=2))
+        (REPO_DIR / "smoke_result.json").write_text(json.dumps(s, indent=2))
         print("Smoke GPU seconds:", s["gpu_seconds"], "est USD:", s["est_usd"])
     elif mode == "full_bench":
         # 6 deterministic seeds of robosuite Lift (0..5) across all 5 ablation stages = 30 episodes
@@ -492,7 +494,7 @@ def main(mode: str = "download_and_smoke"):
             "stages": stage_rows,
             "groups": [gA, gB, gC],
         }
-        Path("/workspace/flash-rua-modal/flashrua_metrics_summary.json").write_text(json.dumps(summary, indent=2))
+        (REPO_DIR / "flashrua_metrics_summary.json").write_text(json.dumps(summary, indent=2))
         art = render_artifacts.remote(summary, video_task="Lift", video_seed=vid_seed)
         print("Rendered artifacts on Modal CPU:", art)
         print(f"=== FULL BENCHMARK COMPLETE: {tot_s:.1f}s H100 GPU (~USD {tot_usd:.2f}) ===")

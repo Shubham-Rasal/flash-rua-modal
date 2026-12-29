@@ -3,3 +3,15 @@ __pycache__/
 *.pkl
 .DS_Store
 .venv/
+/smoke_result.json
+/flashrua_metrics_summary.json
+/libero/data/
+/libero/runs/
+/libero/checkpoints/
+/libero/results/*/
+!/libero/results/v2_full/
+!/libero/results/diagnostics/
+/Inkling-2-Mini/
+.env
+.env.*
+*.safetensors

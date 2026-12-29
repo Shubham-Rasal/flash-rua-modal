@@ -1,0 +1,11 @@
+[final] task 0 trial 0: success=False steps=220 calls=55 lat=6.42s
+[final] task 1 trial 0: success=True steps=114 calls=29 lat=6.93s
+[final] task 2 trial 0: success=True steps=109 calls=28 lat=6.09s
+[final] task 3 trial 0: success=True steps=83 calls=21 lat=5.04s
+[final] task 4 trial 0: success=True steps=121 calls=31 lat=5.40s
+[final] task 5 trial 0: success=True steps=88 calls=22 lat=7.51s
+[final] task 6 trial 0: success=True steps=115 calls=29 lat=5.98s
+[final] task 7 trial 0: success=True steps=116 calls=29 lat=14.03s
+[final] task 8 trial 0: success=True steps=92 calls=23 lat=10.23s
+[final] task 9 trial 0: success=True steps=116 calls=29 lat=6.07s
+=== final: 9/10 ===

@@ -1,0 +1,11 @@
+[ep2] task 0 trial 0: success=True steps=74 calls=19 lat=6.26s
+[ep2] task 1 trial 0: success=True steps=103 calls=26 lat=5.95s
+[ep2] task 2 trial 0: success=True steps=94 calls=24 lat=6.24s
+[ep2] task 3 trial 0: success=True steps=80 calls=20 lat=5.10s
+[ep2] task 4 trial 0: success=True steps=121 calls=31 lat=5.71s
+[ep2] task 5 trial 0: success=True steps=94 calls=24 lat=4.86s
+[ep2] task 6 trial 0: success=True steps=116 calls=29 lat=5.35s
+[ep2] task 7 trial 0: success=True steps=106 calls=27 lat=5.64s
+[ep2] task 8 trial 0: success=True steps=90 calls=23 lat=5.01s
+[ep2] task 9 trial 0: success=True steps=109 calls=28 lat=9.02s
+=== ep2: 10/10 ===

@@ -1,0 +1,281 @@
+{
+  "training": {
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "dataset": "physical-intelligence/libero libero_spatial",
+    "train_episodes": 410,
+    "val_episodes": 22,
+    "epochs": 3,
+    "steps": 588,
+    "trained_tokens": 51697905,
+    "cumulative_trained_tokens": 51697905,
+    "initial_train_nll": 2.17757248878479,
+    "final_train_nll": 0.7724533677101135,
+    "last_20_train_nll_mean": 0.7393442690372467,
+    "epoch_mean_train_nll": {
+      "1": 1.2897187301090784,
+      "2": 1.0917762247275333,
+      "3": 0.8099929073027202
+    },
+    "validation": [
+      {
+        "step": 0,
+        "nll": 2.1856889724731445
+      },
+      {
+        "step": 50,
+        "nll": 1.327534794807434
+      },
+      {
+        "step": 100,
+        "nll": 1.2779384851455688
+      },
+      {
+        "step": 150,
+        "nll": 1.2624714374542236
+      },
+      {
+        "step": 200,
+        "nll": 1.2725484371185303
+      },
+      {
+        "step": 250,
+        "nll": 1.2990466356277466
+      },
+      {
+        "step": 300,
+        "nll": 1.3423429727554321
+      },
+      {
+        "step": 350,
+        "nll": 1.414115071296692
+      },
+      {
+        "step": 400,
+        "nll": 1.5869410037994385
+      },
+      {
+        "step": 450,
+        "nll": 1.667465329170227
+      },
+      {
+        "step": 500,
+        "nll": 1.7444440126419067
+      },
+      {
+        "step": 550,
+        "nll": 1.8152101039886475
+      }
+    ],
+    "best_validation": {
+      "step": 150,
+      "nll": 1.2624714374542236
+    },
+    "tinker_cost_usd": 0.0,
+    "lora_rank": 16,
+    "action_chunk": "8 steps x 7 DoF, effort=0"
+  },
+  "benchmark": {
+    "sync_baseline": {
+      "episodes": 20,
+      "successes": 17,
+      "success_rate": 0.85,
+      "per_task": {
+        "0": {
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "1": {
+          "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "2": {
+          "instruction": "pick up the black bowl from table center and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "3": {
+          "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "4": {
+          "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+          "successes": 1,
+          "episodes": 2,
+          "success_rate": 0.5
+        },
+        "5": {
+          "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "6": {
+          "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "7": {
+          "instruction": "pick up the black bowl on the stove and place it on the plate",
+          "successes": 1,
+          "episodes": 2,
+          "success_rate": 0.5
+        },
+        "8": {
+          "instruction": "pick up the black bowl next to the plate and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "9": {
+          "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+          "successes": 1,
+          "episodes": 2,
+          "success_rate": 0.5
+        }
+      },
+      "steps": 2314,
+      "vlm_calls": 585,
+      "valid_calls": 585,
+      "mean_ttft_ms_call_weighted": 1568.0776278871808,
+      "mean_full_vlm_ms_call_weighted": 1568.0776278871808,
+      "mean_ttft_ms_episode_weighted": 1566.355351980406,
+      "mean_full_vlm_ms_episode_weighted": 1566.355351980406,
+      "effective_vlm_ms_per_action": 396.42411940968054,
+      "effective_vlm_hz": 2.5225508515705624,
+      "mean_episode_effective_vlm_ms_per_action": 397.0534978795923,
+      "mean_episode_effective_vlm_hz": 2.5189157038122234,
+      "mean_blocked_vlm_wait_s": 45.86627061570004,
+      "blocked_pct_of_wall": 88.75092026622092,
+      "mean_episode_blocked_pct": 88.77786803363335,
+      "mean_wall_s": 51.67976904140001,
+      "wall_control_hz": 2.238787094952267,
+      "prompt_tokens": 134715,
+      "cached_tokens": 0,
+      "completion_tokens": 1076352
+    },
+    "flash_rua": {
+      "episodes": 20,
+      "successes": 20,
+      "success_rate": 1.0,
+      "per_task": {
+        "0": {
+          "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "1": {
+          "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "2": {
+          "instruction": "pick up the black bowl from table center and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "3": {
+          "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "4": {
+          "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "5": {
+          "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "6": {
+          "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "7": {
+          "instruction": "pick up the black bowl on the stove and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "8": {
+          "instruction": "pick up the black bowl next to the plate and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        },
+        "9": {
+          "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+          "successes": 2,
+          "episodes": 2,
+          "success_rate": 1.0
+        }
+      },
+      "steps": 2073,
+      "vlm_calls": 526,
+      "valid_calls": 509,
+      "mean_ttft_ms_call_weighted": 124.65970684220484,
+      "mean_full_vlm_ms_call_weighted": 792.2848665988604,
+      "mean_ttft_ms_episode_weighted": 124.91387075906194,
+      "mean_full_vlm_ms_episode_weighted": 792.0147028466133,
+      "effective_vlm_ms_per_action": 181.0258649908345,
+      "effective_vlm_hz": 5.524072485722584,
+      "mean_episode_effective_vlm_ms_per_action": 181.27477309867908,
+      "mean_episode_effective_vlm_hz": 5.517624828499842,
+      "mean_blocked_vlm_wait_s": 18.763330906299995,
+      "blocked_pct_of_wall": 76.82860425989588,
+      "mean_episode_blocked_pct": 76.91981853990139,
+      "mean_wall_s": 24.422324324450017,
+      "wall_control_hz": 4.244067789085598,
+      "prompt_tokens": 465,
+      "cached_tokens": 0,
+      "completion_tokens": 3680
+    }
+  },
+  "cost": {
+    "final_full_gpu_s": 2129.469459237,
+    "final_full_usd": 2.3365,
+    "h100_usd_per_hour": 3.95
+  },
+  "video": {
+    "task_id": 0,
+    "trial": 1,
+    "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "playback_speed": 3,
+    "modes": {
+      "sync_baseline": {
+        "success": true,
+        "steps": 82,
+        "recorded_end_s": 42.859324288999915
+      },
+      "flash_rua": {
+        "success": true,
+        "steps": 94,
+        "recorded_end_s": 23.905464446000224
+      }
+    },
+    "keyframe_indices": [
+      0,
+      72,
+      143,
+      214,
+      286
+    ]
+  }
+}
